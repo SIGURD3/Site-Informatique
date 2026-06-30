@@ -1,0 +1,267 @@
+
+body {
+    font-family: "Source Serif 4", serif;
+    color: #FFF5F7;
+    font-weight: lighter;
+}
+h1{
+   font-size: 2.5em;
+   text-align: center;
+   text-decoration:underline ;
+}
+h2{
+   font-size: 2em;
+}
+h3{
+   font-size: 1.5em;
+}
+p{
+   font-size: 1.25em;
+}
+body{
+
+background: #171621;
+background: linear-gradient(90deg, rgba(23, 22, 33, 1) 0%, rgba(50, 32, 135, 1) 63%);
+
+}
+body {
+    color: ;
+}
+
+.conteneur{
+   display: flex;
+   flex-direction: row;
+   justify-content: space-around;
+}
+
+.bouton {
+font-size: 2.5em;
+color: #FFF5F7;
+border: 3px #7045be solid;
+background-color: rgb(53, 14, 97);
+border-radius: 12px;
+text-decoration: none;
+width: 10rem;
+height: 10rem;
+
+
+
+}
+
+
+
+
+
+
+.bouton {
+  transition: transform 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
+}
+
+.bouton:hover {
+  box-shadow: rgba(0, 0, 0, 0.56) 0px 22px 70px 4px;
+  border-color: #C58B52;
+  transform: scale(1.5);
+}
+
+
+.bouton1:hover{
+box-shadow: rgba(0, 0, 0, 0.56) 0px 22px 70px 4px;
+}
+
+.bouton2:hover{
+box-shadow: rgba(0, 0, 0, 0.56) 0px 22px 70px 4px;
+}
+
+.bouton3:hover{
+box-shadow: rgba(0, 0, 0, 0.56) 0px 22px 70px 4px;
+}
+
+.bouton4:hover{
+box-shadow: rgba(0, 0, 0, 0.56) 0px 22px 70px 4px;
+}
+
+.bouton5:hover{
+box-shadow: rgba(0, 0, 0, 0.56) 0px 22px 70px 4px;
+}
+
+.bouton6:hover{
+box-shadow: rgba(0, 0, 0, 0.56) 0px 22px 70px 4px;
+}
+
+.bouton7:hover{
+box-shadow: rgba(0, 0, 0, 0.56) 0px 22px 70px 4px;
+}
+
+.bouton8:hover{
+box-shadow: rgba(0, 0, 0, 0.56) 0px 22px 70px 4px;
+}
+
+
+
+footer{
+   text-align: center;
+font-size: 1.3em;
+}
+
+.important{
+
+   color:#C58B52 ;
+   font-weight: 700;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.bouton1{
+   font-size: 2.5em;
+color: #FFF5F7;
+border: 3px #7045be solid;
+background-color: rgb(53, 14, 97);
+border-radius: 5px;
+display: inline;
+text-align: center;
+text-decoration: none;
+
+
+
+
+
+
+
+
+
+}
+.bouton2{
+   font-size: 2.5em;
+color: #FFF5F7;
+border: 3px #7045be solid;
+background-color: rgb(53, 14, 97);
+border-radius: 5px;
+display: inline;
+text-align: center;
+text-decoration: none;
+
+
+
+
+
+
+
+
+
+}
+.bouton3{
+   font-size: 2.5em;
+color: #FFF5F7;
+border: 3px #7045be solid;
+background-color: rgb(53, 14, 97);
+border-radius: 5px;
+display: inline;
+text-align: center;
+text-decoration: none;
+
+
+
+
+
+
+}
+.bouton4{
+   font-size: 2.5em;
+color: #FFF5F7;
+border: 3px #7045be solid;
+background-color: rgb(53, 14, 97);
+border-radius: 5px;
+display: inline;
+text-align: center;
+text-decoration: none;
+
+
+
+
+
+
+
+
+
+}
+.bouton5{
+   font-size: 2.5em;
+color: #FFF5F7;
+border: 3px #7045be solid;
+background-color: rgb(53, 14, 97);
+border-radius: 5px;
+display: inline;
+text-align: center;
+text-decoration: none;
+
+
+
+
+
+
+
+
+}
+.bouton6{
+   font-size: 2.5em;
+color: #FFF5F7;
+border: 3px #7045be solid;
+background-color: rgb(53, 14, 97);
+border-radius: 5px;
+display: inline;
+text-align: center;
+text-decoration: none;
+
+
+
+
+
+
+
+
+}
+.bouton7{
+   font-size: 2.5em;
+color: #FFF5F7;
+border: 3px #7045be solid;
+background-color: rgb(53, 14, 97);
+border-radius: 5px;
+display: inline;
+text-align: center;
+text-decoration: none;
+
+
+
+
+
+
+}
+.bouton8{
+   font-size: 2.5em;
+color: #FFF5F7;
+border: 3px #7045be solid;
+background-color: rgb(53, 14, 97);
+border-radius: 5px;
+display: inline;
+text-align: center;
+text-decoration: none;
+
+
+
+}
